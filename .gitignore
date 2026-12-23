@@ -1,0 +1,37 @@
+﻿
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+
+# Build output
+[Bb]in/
+[Oo]bj/
+Debug/
+Release/
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Signing keys and certificates
+*.snk
+*.pfx
+*.pem
+*.key
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+
+# Secrets
+.env
+.env.*
+secrets.json
+*.local.json
+
+# Logs
+*.log
+

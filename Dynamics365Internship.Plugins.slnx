@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Dynamics365Internship.Plugins.Tests/Dynamics365Internship.Plugins.Tests.csproj" Id="4b50b86a-ce47-482e-9b42-e4dbf34de62e" />
+  <Project Path="Dynamics365Internship.Plugins/Dynamics365Internship.Plugins.csproj" Id="c1486300-1319-4372-9e80-d5f6982d24e0" />
+</Solution>
